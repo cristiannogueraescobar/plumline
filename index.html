@@ -108,9 +108,11 @@
     when it hits one instead of returning an approximation without saying so.
   </p>
   <p>
-    Quantities come back as continuous values. If your answer has to be a whole
-    number of trucks or shifts, treat the result as guidance and round it
-    yourself — Plumline does not yet constrain variables to integers.
+    Quantities can come back as whole numbers when they have to. Tick "whole
+    numbers only" and Plumline searches for the best combination of integers
+    rather than rounding a fractional answer, which is not the same thing and
+    is usually worse. If the search runs out of time with a valid answer in
+    hand, it says the answer is the best it found rather than the best there is.
   </p>
 </section>
 
